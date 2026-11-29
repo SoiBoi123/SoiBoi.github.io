@@ -160,6 +160,9 @@ a.bay:hover, a.bay:focus-visible { border-color: var(--a2); }
 .repo h2 { color: var(--t); font-weight: 700; }
 .repo span { color: var(--dim); }
 .repo p { grid-column: 1 / -1; color: var(--soft); }
+.repo .chip { grid-column: 1 / -1; justify-self: start; margin-top: 6px; font-style: normal; }
+.chip.ai { background: color-mix(in srgb, var(--t) 16%, transparent); border-color: var(--t); font-style: normal; }
+.cm .chip { margin-left: 6px; vertical-align: 1px; }
 .md section { margin-top: 26px; scroll-margin-top: 14px; }
 .md h2 { color: var(--t); font-weight: 700; font-size: 1.12em; margin-bottom: 6px; }
 .md h2::before { content: '## '; color: var(--dim); }
